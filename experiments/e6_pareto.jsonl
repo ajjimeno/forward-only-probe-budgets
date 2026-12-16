@@ -1,0 +1,9 @@
+{"config": "bp-full-gpu", "trainable_M": 441.01, "peak_vram_gb": 8.072, "opt_state_gb": 5.292, "host_rss_delta_gb": 1.08, "sec_per_step": 2.21, "note": "AdamW state on GPU"}
+{"config": "bp-full-cpu", "trainable_M": 441.01, "peak_vram_gb": 2.778, "opt_state_gb": 5.292, "host_rss_delta_gb": 6.39, "sec_per_step": 3.06, "note": "AdamW state in host RAM"}
+{"config": "bp-lora", "trainable_M": 20.19, "peak_vram_gb": 3.619, "opt_state_gb": 0.242, "host_rss_delta_gb": 1.1, "sec_per_step": 1.37, "note": "AdamW state on GPU"}
+{"config": "bp-top2", "trainable_M": 6.29, "peak_vram_gb": 1.057, "opt_state_gb": 0.075, "host_rss_delta_gb": 1.1, "sec_per_step": 0.37, "note": "AdamW state on GPU"}
+{"config": "fwd-full", "trainable_M": 3.15, "peak_vram_gb": 1.14, "opt_state_gb": 0.038, "host_rss_delta_gb": 1.06, "sec_per_step": 0.73, "note": "1024 probe directions, no autograd graph"}
+{"config": "fwd-budget", "trainable_M": 3.15, "peak_vram_gb": 1.014, "opt_state_gb": 0.038, "host_rss_delta_gb": 1.05, "sec_per_step": 0.47, "note": "32 probe directions, no autograd graph"}
+{"config": "bp-all-dp", "trainable_M": 88.08, "peak_vram_gb": 3.435, "opt_state_gb": 1.057, "host_rss_delta_gb": 1.05, "sec_per_step": 0.53, "note": "AdamW state on GPU"}
+{"config": "bp-all-dp-ckpt", "trainable_M": 88.08, "peak_vram_gb": 2.206, "opt_state_gb": 1.057, "host_rss_delta_gb": 1.02, "sec_per_step": 0.61, "note": "gradient checkpointing on"}
+{"config": "fwd-all-dp", "trainable_M": 88.08, "peak_vram_gb": 2.02, "opt_state_gb": 1.057, "host_rss_delta_gb": 1.07, "sec_per_step": 41.11, "note": "r=32 probes at all 28 sites, no autograd graph"}

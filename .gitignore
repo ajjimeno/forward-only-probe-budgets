@@ -1,0 +1,6 @@
+__pycache__/
+assets/
+data/*.json
+data/*.jsonl
+data/ckpt/
+work/

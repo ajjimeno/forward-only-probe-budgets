@@ -1,0 +1,7 @@
+{"levels": 4, "pct": 181.8194, "cos_p": 0.5747, "cos_s": 0.8572, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.006, "mag_s": 0.0035, "delta": 2.7487, "ratio": 0.2, "pct_sd": 42.8}
+{"levels": 8, "pct": 120.8434, "cos_p": 0.8426, "cos_s": 0.9838, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0038, "mag_s": 0.0032, "delta": 1.3743, "ratio": 0.4, "pct_sd": 1.0}
+{"levels": 12, "pct": 71.7838, "cos_p": 0.9182, "cos_s": 0.995, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0023, "mag_s": 0.0032, "delta": 0.9162, "ratio": 0.6, "pct_sd": 10.3}
+{"levels": 16, "pct": 39.9769, "cos_p": 0.9291, "cos_s": 0.9949, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0016, "mag_s": 0.003, "delta": 0.6872, "ratio": 0.8, "pct_sd": 19.1}
+{"levels": 24, "pct": 128.9359, "cos_p": 0.9651, "cos_s": 0.9988, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0039, "mag_s": 0.003, "delta": 0.4581, "ratio": 1.2, "pct_sd": 9.3}
+{"levels": 32, "pct": 88.655, "cos_p": 0.9837, "cos_s": 0.9992, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0027, "mag_s": 0.003, "delta": 0.3436, "ratio": 1.6, "pct_sd": 4.3}
+{"levels": 64, "pct": 106.7121, "cos_p": 0.9928, "cos_s": 0.9998, "flat_p": 0.0, "flat_s": 0.0, "mag_p": 0.0032, "mag_s": 0.003, "delta": 0.1718, "ratio": 3.2, "pct_sd": 3.0}

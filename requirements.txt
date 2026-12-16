@@ -1,0 +1,12 @@
+# Versions the results were produced with (Python 3.10, CUDA 12.4).
+torch==2.6.0
+transformers==5.15.0
+tokenizers==0.22.2
+safetensors==0.8.0
+accelerate==1.4.0
+peft==0.20.0
+numpy==1.26.4
+# figures and data download only
+matplotlib==3.9.2
+pyarrow
+huggingface_hub   # model downloads (also pulled in by transformers)

@@ -1,0 +1,33 @@
+{
+ "ckpt": "assets/ckpt_B_s0",
+ "data": "assets/bundle/train_S.jsonl.gz",
+ "out": "experiments/e33/budgeted_zero_one_s0.3_s1",
+ "blocks": 2,
+ "max_length": 2048,
+ "budget_tokens": 1000000,
+ "step_tokens": 32768,
+ "lr": 0.0002,
+ "sigma": 0.3,
+ "chunk": 16,
+ "seed": 1,
+ "resume": false,
+ "gaussian": 0,
+ "backprop": false,
+ "vscale": false,
+ "reset": true,
+ "heldout": "assets/bundle/eval_h125.json",
+ "r": 32,
+ "loss": "zero_one",
+ "refresh": 8,
+ "save_model": false,
+ "save_resume": false,
+ "trainable_params": 6291456,
+ "target_blocks": [
+  26,
+  27
+ ],
+ "records": 970,
+ "loss_fn": "zero_one",
+ "method": "hadamard_budgeted",
+ "gamma": 0.0
+}

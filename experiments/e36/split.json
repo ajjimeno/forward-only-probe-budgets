@@ -1,0 +1,16 @@
+{
+ "train": 20000,
+ "val": 500,
+ "test": 1000,
+ "seed": 0,
+ "val_example": {
+  "question": "Which Game has an Opponent of detroit red wings, and a March smaller than 12?",
+  "context": "CREATE TABLE table_name_13 (game VARCHAR, opponent VARCHAR, march VARCHAR)",
+  "answer": "SELECT COUNT(game) FROM table_name_13 WHERE opponent = \"detroit red wings\" AND march < 12"
+ },
+ "test_example": {
+  "question": "What was the result in the election in the Kentucky 1 district? ",
+  "context": "CREATE TABLE table_2668367_7 (result VARCHAR, district VARCHAR)",
+  "answer": "SELECT result FROM table_2668367_7 WHERE district = \"Kentucky 1\""
+ }
+}

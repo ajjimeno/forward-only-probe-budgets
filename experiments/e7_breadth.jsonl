@@ -1,0 +1,9 @@
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 0, "rel": 0.083, "rows": 1775, "r90": 320, "r95": 426, "r99": 614}
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 3, "rel": 0.333, "rows": 1775, "r90": 359, "r95": 471, "r99": 649}
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 6, "rel": 0.583, "rows": 1775, "r90": 354, "r95": 466, "r99": 646}
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 8, "rel": 0.75, "rows": 1775, "r90": 344, "r95": 453, "r99": 636}
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 10, "rel": 0.917, "rows": 1775, "r90": 309, "r95": 406, "r99": 586}
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 11, "rel": 1.0, "rows": 1775, "r90": 261, "r95": 340, "r99": 480}
+{"part": "descent", "model": "gpt2", "decoder": "full", "probes_per_step": 768.0, "weight_cos": 1.0, "dL_eta0.01": -0.00015305, "dL_eta0.03": 0.00087756, "pct_of_full": 100.0}
+{"part": "descent", "model": "gpt2", "decoder": "subspace", "probes_per_step": 93.3, "weight_cos": 0.709, "dL_eta0.01": -0.00011658, "dL_eta0.03": 0.00120285, "pct_of_full": 137.1}
+{"part": "descent", "model": "gpt2", "decoder": "random", "probes_per_step": 63.0, "weight_cos": 0.2953, "dL_eta0.01": -0.00014827, "dL_eta0.03": -2.196e-05, "pct_of_full": -2.5}

@@ -1,0 +1,6 @@
+{"step": 1, "of": 2, "loss": 0.134, "tokens": 32837, "gnorm": 0.081, "sec": 20.3, "tok_s": 1618.3, "seed": 0, "blocks": 1, "r": 32, "refresh": 24}
+{"step": 2, "of": 2, "loss": 0.0853, "tokens": 66072, "gnorm": 0.031, "sec": 23.2, "tok_s": 2849.4, "seed": 0, "blocks": 1, "r": 32, "refresh": 24}
+{"step": 1, "of": 2, "loss": 0.1287, "tokens": 34331, "gnorm": 0.108, "sec": 21.4, "tok_s": 1607.9, "seed": 1, "blocks": 1, "r": 32, "refresh": 24}
+{"step": 2, "of": 2, "loss": 0.1119, "tokens": 67998, "gnorm": 0.032, "sec": 24.3, "tok_s": 2800.9, "seed": 1, "blocks": 1, "r": 32, "refresh": 24}
+{"step": 1, "of": 2, "loss": 0.1259, "tokens": 33150, "gnorm": 0.093, "sec": 20.2, "tok_s": 1643.3, "seed": 2, "blocks": 1, "r": 32, "refresh": 24}
+{"step": 2, "of": 2, "loss": 0.0753, "tokens": 67236, "gnorm": 0.029, "sec": 23.1, "tok_s": 2909.9, "seed": 2, "blocks": 1, "r": 32, "refresh": 24}

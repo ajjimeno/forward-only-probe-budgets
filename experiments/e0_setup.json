@@ -1,0 +1,79 @@
+{
+ "model": {
+  "params_total": 441008128,
+  "params_by_kind_M": {
+   "lm_head.weight": 0.27,
+   "embed_tokens.weight": 0.27,
+   "input_layernorm.weight": 0.029,
+   "down_proj.weight": 88.08,
+   "gate_proj.weight": 88.08,
+   "up_proj.weight": 88.08,
+   "post_attention_layernorm.weight": 0.029,
+   "k_norm.weight": 0.004,
+   "k_proj.weight": 29.36,
+   "o_proj.weight": 58.72,
+   "q_norm.weight": 0.004,
+   "q_proj.weight": 58.72,
+   "v_proj.weight": 29.36,
+   "norm.weight": 0.001
+  },
+  "blocks": 28,
+  "D": 1024,
+  "D_ff": 3072,
+  "heads_q": 16,
+  "heads_kv": 8,
+  "head_dim": 128,
+  "vocab": 264,
+  "rms_norm_eps": 1e-06,
+  "rope_theta": 1000000,
+  "tie_declared_in_config": true,
+  "readout_separate_from_embedding": true,
+  "down_proj_all_M": 88.08
+ },
+ "finetune": {
+  "lr": 2e-05,
+  "micro": 16,
+  "accum": 4,
+  "max_length": 2048,
+  "records": 41535,
+  "steps": 649,
+  "tokens": 51299811,
+  "minutes": 69.7,
+  "loss_first": 0.1474,
+  "loss_last": 0.0923
+ },
+ "data": {
+  "bundle": "train_S.jsonl.gz",
+  "records_in_bundle": 970,
+  "first_record": {
+   "demos": 3,
+   "prompt_tokens": 762,
+   "answer_tokens": 110,
+   "sequence": 872,
+   "query_grid": [
+    10,
+    10
+   ],
+   "answer_grid": [
+    10,
+    10
+   ]
+  },
+  "over_n": 200,
+  "seq_min": 100,
+  "seq_max": 2044,
+  "seq_median": 991,
+  "credited_min": 4,
+  "credited_max": 600,
+  "credited_median": 110,
+  "credited_frac_pct": 11.9
+ },
+ "env": {
+  "torch": "2.6.0+cu124",
+  "transformers": "5.15.0",
+  "python": "3.10",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+  "vram_gib": 8.0
+ }
+}

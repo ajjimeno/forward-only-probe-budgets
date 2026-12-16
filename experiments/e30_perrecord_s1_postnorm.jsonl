@@ -1,0 +1,6 @@
+{"decoder": "full", "probes_per_step": 1024.0, "weight_cos": 1.0, "dL_eta0.003": 0.00061228, "dL_eta0.01": 0.00176646, "dL_eta0.03": 0.0042621, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "subspace", "probes_per_step": 81.6, "weight_cos": 1.0, "dL_eta0.003": 0.00060801, "dL_eta0.01": 0.00176914, "dL_eta0.03": 0.00426144, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "random", "probes_per_step": 73.0, "weight_cos": 0.2625, "dL_eta0.003": 0.00019889, "dL_eta0.01": 0.00064015, "dL_eta0.03": 0.00149529, "pct_of_full": 35.1, "best_eta": 0.03}
+{"decoder": "gaussian", "probes_per_step": 73.0, "weight_cos": 0.2586, "dL_eta0.003": 0.00013991, "dL_eta0.01": 0.00059288, "dL_eta0.03": 0.00138126, "pct_of_full": 32.4, "best_eta": 0.03}
+{"decoder": "random_rec", "probes_per_step": 73.0, "weight_cos": 0.2808, "dL_eta0.003": 0.00019231, "dL_eta0.01": 0.00063827, "dL_eta0.03": 0.00155528, "pct_of_full": 36.5, "best_eta": 0.03}
+{"decoder": "gaussian_rec", "probes_per_step": 73.0, "weight_cos": 0.2716, "dL_eta0.003": 0.00020856, "dL_eta0.01": 0.00065125, "dL_eta0.03": 0.00148442, "pct_of_full": 34.8, "best_eta": 0.03}

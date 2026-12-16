@@ -1,0 +1,9 @@
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 0, "rel": 0.083, "rows": 1705, "r90": 406, "r95": 510, "r99": 670}
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 3, "rel": 0.333, "rows": 1705, "r90": 379, "r95": 484, "r99": 651}
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 6, "rel": 0.583, "rows": 1705, "r90": 359, "r95": 467, "r99": 643}
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 8, "rel": 0.75, "rows": 1705, "r90": 310, "r95": 418, "r99": 609}
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 10, "rel": 0.917, "rows": 1705, "r90": 299, "r95": 394, "r99": 577}
+{"part": "budget", "model": "EleutherAI/pythia-160m", "D": 768, "L": 12, "block": 11, "rel": 1.0, "rows": 1705, "r90": 265, "r95": 344, "r99": 484}
+{"part": "descent", "model": "EleutherAI/pythia-160m", "decoder": "full", "probes_per_step": 768.0, "weight_cos": 1.0, "dL_eta0.01": 0.02211441, "dL_eta0.03": 0.0626342, "pct_of_full": 100.0}
+{"part": "descent", "model": "EleutherAI/pythia-160m", "decoder": "subspace", "probes_per_step": 62.7, "weight_cos": 0.6427, "dL_eta0.01": 0.01294554, "dL_eta0.03": 0.03236802, "pct_of_full": 51.7}
+{"part": "descent", "model": "EleutherAI/pythia-160m", "decoder": "random", "probes_per_step": 63.0, "weight_cos": 0.2862, "dL_eta0.01": 0.00637466, "dL_eta0.03": 0.01825383, "pct_of_full": 29.1}

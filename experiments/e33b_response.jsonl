@@ -1,0 +1,6 @@
+{"sigma": 0.01, "records": 4, "pct_nonzero_pairs": 0.0, "pct_positions_touched": 0.0, "cos_hinge_cycle_autograd": 0.99, "cos_zero_one_cycle_hinge_autograd": 0.0}
+{"sigma": 0.03, "records": 4, "pct_nonzero_pairs": 0.0, "pct_positions_touched": 1.0, "cos_hinge_cycle_autograd": 1.0, "cos_zero_one_cycle_hinge_autograd": 0.04}
+{"sigma": 0.1, "records": 4, "pct_nonzero_pairs": 1.1, "pct_positions_touched": 6.0, "cos_hinge_cycle_autograd": 0.99, "cos_zero_one_cycle_hinge_autograd": 0.42}
+{"sigma": 0.3, "records": 4, "pct_nonzero_pairs": 4.7, "pct_positions_touched": 18.0, "cos_hinge_cycle_autograd": 0.96, "cos_zero_one_cycle_hinge_autograd": 0.57}
+{"sigma": 1.0, "records": 4, "pct_nonzero_pairs": 16.4, "pct_positions_touched": 51.0, "cos_hinge_cycle_autograd": 0.73, "cos_zero_one_cycle_hinge_autograd": 0.42}
+{"sigma": 3.0, "records": 4, "pct_nonzero_pairs": 55.8, "pct_positions_touched": 100.0, "cos_hinge_cycle_autograd": 0.29, "cos_zero_one_cycle_hinge_autograd": 0.14}

@@ -1,0 +1,7 @@
+{"seed": 0, "r": 32, "refresh": 8, "blocks": 2, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11538665662844398, "tasks": 104, "tokens": 14998}, "arm": "budgeted"}
+{"seed": 1, "r": 32, "refresh": 8, "blocks": 2, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.1171062701488673, "tasks": 104, "tokens": 14998}, "arm": "budgeted"}
+{"seed": 2, "r": 32, "refresh": 8, "blocks": 2, "gaussian": 0, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11719729849907982, "tasks": 104, "tokens": 14998}, "arm": "budgeted"}
+{"seed": 0, "r": 1024, "refresh": 8, "blocks": 2, "gaussian": 0, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11557420658113829, "tasks": 104, "tokens": 14998}, "arm": "full"}
+{"seed": 0, "r": 32, "refresh": 8, "blocks": 2, "gaussian": 156, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11503605395585302, "tasks": 104, "tokens": 14998}, "arm": "gaussian"}
+{"seed": 1, "r": 32, "refresh": 8, "blocks": 2, "gaussian": 156, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11522427225314803, "tasks": 104, "tokens": 14998}, "arm": "gaussian"}
+{"seed": 2, "r": 32, "refresh": 8, "blocks": 2, "gaussian": 156, "before": {"loss": 0.11491680031652005, "tasks": 104, "tokens": 14998}, "after": {"loss": 0.11491157854397403, "tasks": 104, "tokens": 14998}, "arm": "gaussian"}

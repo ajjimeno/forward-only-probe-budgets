@@ -1,0 +1,24 @@
+{
+ "ckpt": "ckpt_B_s0",
+ "data": "bundle/train_S.jsonl.gz",
+ "out": "<run-dir>/arm_budget",
+ "blocks": 2,
+ "max_length": 2048,
+ "budget_tokens": 1000000,
+ "step_tokens": 32768,
+ "lr": 0.0002,
+ "sigma": 0.01,
+ "chunk": 16,
+ "seed": 0,
+ "resume": false,
+ "r": 32,
+ "refresh": 8,
+ "trainable_params": 6291456,
+ "target_blocks": [
+  26,
+  27
+ ],
+ "records": 970,
+ "method": "hadamard_budgeted",
+ "gamma": 0.0
+}

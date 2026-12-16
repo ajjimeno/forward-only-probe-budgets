@@ -1,0 +1,6 @@
+{"model": "Qwen/Qwen3-0.6B", "D": 1024, "L": 28, "block": 26, "rel_depth": 0.964, "ntok": 1720, "part_ratio": 465.08, "r90": 307, "r95": 394, "r99": 567, "frac90": 0.2998, "frac95": 0.3848, "frac99": 0.5537}
+{"model": "Qwen/Qwen3-0.6B", "D": 1024, "L": 28, "block": 14, "rel_depth": 0.536, "ntok": 1720, "part_ratio": 648.3, "r90": 449, "r95": 581, "r99": 812, "frac90": 0.4385, "frac95": 0.5674, "frac99": 0.793}
+{"model": "Qwen/Qwen2.5-Coder-1.5B", "D": 1536, "L": 28, "block": 26, "rel_depth": 0.964, "ntok": 1720, "part_ratio": 575.48, "r90": 360, "r95": 459, "r99": 684, "frac90": 0.2344, "frac95": 0.2988, "frac99": 0.4453}
+{"model": "Qwen/Qwen2.5-Coder-1.5B", "D": 1536, "L": 28, "block": 14, "rel_depth": 0.536, "ntok": 1720, "part_ratio": 836.66, "r90": 558, "r95": 725, "r99": 1040, "frac90": 0.3633, "frac95": 0.472, "frac99": 0.6771}
+{"model": "Qwen/Qwen3-1.7B", "D": 2048, "L": 28, "block": 26, "rel_depth": 0.964, "ntok": 1720, "part_ratio": 523.21, "r90": 341, "r95": 436, "r99": 639, "frac90": 0.1665, "frac95": 0.2129, "frac99": 0.312}
+{"model": "Qwen/Qwen3-1.7B", "D": 2048, "L": 28, "block": 14, "rel_depth": 0.536, "ntok": 1720, "part_ratio": 895.67, "r90": 602, "r95": 793, "r99": 1153, "frac90": 0.2939, "frac95": 0.3872, "frac99": 0.563}

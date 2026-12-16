@@ -1,0 +1,4 @@
+{"method": "backprop-exact", "seeds": 3, "dL_eta0.01": 0.0, "sd_eta0.01": 0.0, "dL_eta0.03": 0.0, "sd_eta0.03": 0.0, "pct_of_ste": 0.0}
+{"method": "backprop-STE", "seeds": 3, "dL_eta0.01": 0.00346698, "sd_eta0.01": 0.00059138, "dL_eta0.03": 0.0097646, "sd_eta0.03": 0.00207987, "pct_of_ste": 100.0}
+{"method": "probe-full", "seeds": 3, "dL_eta0.01": 0.00538719, "sd_eta0.01": 0.00102725, "dL_eta0.03": 0.01410112, "sd_eta0.03": 0.00234022, "pct_of_ste": 144.4}
+{"method": "probe-subspace", "seeds": 3, "dL_eta0.01": 0.0051342, "sd_eta0.01": 0.00091249, "dL_eta0.03": 0.01363913, "sd_eta0.03": 0.0022843, "pct_of_ste": 139.7}

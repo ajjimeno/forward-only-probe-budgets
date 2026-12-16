@@ -1,0 +1,33 @@
+{
+ "ckpt": "assets/ckpt_B_s0",
+ "data": "assets/bundle/train_S.jsonl.gz",
+ "out": "experiments/e33/gaussian169_hinge_s0.01_s2",
+ "blocks": 2,
+ "max_length": 2048,
+ "budget_tokens": 1000000,
+ "step_tokens": 32768,
+ "lr": 0.0002,
+ "sigma": 0.01,
+ "chunk": 16,
+ "seed": 2,
+ "resume": false,
+ "gaussian": 169,
+ "backprop": false,
+ "vscale": false,
+ "reset": true,
+ "heldout": "assets/bundle/eval_h125.json",
+ "r": 32,
+ "loss": "hinge",
+ "refresh": 8,
+ "save_model": false,
+ "save_resume": false,
+ "trainable_params": 6291456,
+ "target_blocks": [
+  26,
+  27
+ ],
+ "records": 970,
+ "loss_fn": "hinge",
+ "method": "gaussian",
+ "gamma": 0.0
+}

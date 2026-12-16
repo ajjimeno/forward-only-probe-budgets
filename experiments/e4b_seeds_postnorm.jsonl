@@ -1,0 +1,9 @@
+{"decoder": "full", "probes_per_step": 1024.0, "weight_cos": 1.0, "dL_eta0.003": 0.00061228, "dL_eta0.01": 0.00176646, "dL_eta0.03": 0.0042621, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "subspace", "probes_per_step": 81.6, "weight_cos": 1.0, "dL_eta0.003": 0.00060801, "dL_eta0.01": 0.00176914, "dL_eta0.03": 0.00426144, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "random", "probes_per_step": 73.0, "weight_cos": 0.2679, "dL_eta0.003": 0.0001793, "dL_eta0.01": 0.00058343, "dL_eta0.03": 0.00147781, "pct_of_full": 34.7, "best_eta": 0.03}
+{"decoder": "full", "probes_per_step": 1024.0, "weight_cos": 1.0, "dL_eta0.003": 0.00061228, "dL_eta0.01": 0.00176646, "dL_eta0.03": 0.0042621, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "subspace", "probes_per_step": 81.6, "weight_cos": 1.0, "dL_eta0.003": 0.00060801, "dL_eta0.01": 0.00176914, "dL_eta0.03": 0.00426144, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "random", "probes_per_step": 73.0, "weight_cos": 0.2625, "dL_eta0.003": 0.00019889, "dL_eta0.01": 0.00064015, "dL_eta0.03": 0.00149529, "pct_of_full": 35.1, "best_eta": 0.03}
+{"decoder": "full", "probes_per_step": 1024.0, "weight_cos": 1.0, "dL_eta0.003": 0.00061228, "dL_eta0.01": 0.00176646, "dL_eta0.03": 0.0042621, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "subspace", "probes_per_step": 81.6, "weight_cos": 1.0, "dL_eta0.003": 0.00060801, "dL_eta0.01": 0.00176914, "dL_eta0.03": 0.00426144, "pct_of_full": 100.0, "best_eta": 0.03}
+{"decoder": "random", "probes_per_step": 73.0, "weight_cos": 0.2654, "dL_eta0.003": 0.00019829, "dL_eta0.01": 0.00059027, "dL_eta0.03": 0.00146033, "pct_of_full": 34.3, "best_eta": 0.03}

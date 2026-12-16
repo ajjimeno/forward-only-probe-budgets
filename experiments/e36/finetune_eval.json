@@ -1,0 +1,17 @@
+{
+ "model": "HuggingFaceTB/SmolLM2-1.7B",
+ "task": "b-mc2/sql-create-context",
+ "steps": 2500,
+ "epochs": 2,
+ "lr": 0.0002,
+ "lora_rank": 16,
+ "test": {
+  "loss": 0.026026512375853864,
+  "acc": 0.9922441651705566,
+  "exact": 0.829,
+  "tokens": 27850,
+  "records": 1000
+ },
+ "merged": "data/ckpt/e36_smollm2_sql/merged",
+ "minutes": 67.1
+}

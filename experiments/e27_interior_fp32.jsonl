@@ -1,0 +1,12 @@
+{"block": 12, "sigma": 0.001, "record": 0, "tokens": 872, "precision": "fp32", "cos_site_credited": 0.1545, "cos_weight_credited": 0.2451, "cos_weight_true": 0.2015, "cos_credited_vs_true": 0.4545, "sec": 150.9}
+{"block": 12, "sigma": 0.01, "record": 0, "tokens": 872, "precision": "fp32", "cos_site_credited": 0.1548, "cos_weight_credited": 0.2454, "cos_weight_true": 0.2015, "cos_credited_vs_true": 0.4545, "sec": 153.4}
+{"block": 4, "sigma": 0.001, "record": 0, "tokens": 872, "precision": "fp32", "cos_site_credited": 0.0578, "cos_weight_credited": 0.0853, "cos_weight_true": 0.2823, "cos_credited_vs_true": 0.4656, "sec": 235.4}
+{"block": 4, "sigma": 0.01, "record": 0, "tokens": 872, "precision": "fp32", "cos_site_credited": 0.0576, "cos_weight_credited": 0.0841, "cos_weight_true": 0.2816, "cos_credited_vs_true": 0.4656, "sec": 236.3}
+{"block": 12, "sigma": 0.001, "record": 1, "tokens": 858, "precision": "fp32", "cos_site_credited": 0.1754, "cos_weight_credited": 0.2518, "cos_weight_true": 0.2626, "cos_credited_vs_true": 0.4555, "sec": 154.1}
+{"block": 12, "sigma": 0.01, "record": 1, "tokens": 858, "precision": "fp32", "cos_site_credited": 0.1753, "cos_weight_credited": 0.252, "cos_weight_true": 0.2628, "cos_credited_vs_true": 0.4555, "sec": 154.6}
+{"block": 4, "sigma": 0.001, "record": 1, "tokens": 858, "precision": "fp32", "cos_site_credited": 0.0932, "cos_weight_credited": 0.2168, "cos_weight_true": 0.3797, "cos_credited_vs_true": 0.3216, "sec": 239.2}
+{"block": 4, "sigma": 0.01, "record": 1, "tokens": 858, "precision": "fp32", "cos_site_credited": 0.0944, "cos_weight_credited": 0.2188, "cos_weight_true": 0.378, "cos_credited_vs_true": 0.3216, "sec": 239.8}
+{"block": 12, "sigma": 0.001, "record": 2, "tokens": 100, "precision": "fp32", "cos_site_credited": 0.1438, "cos_weight_credited": 0.1608, "cos_weight_true": 0.3288, "cos_credited_vs_true": 0.1704, "sec": 17.5}
+{"block": 12, "sigma": 0.01, "record": 2, "tokens": 100, "precision": "fp32", "cos_site_credited": 0.1454, "cos_weight_credited": 0.1627, "cos_weight_true": 0.3287, "cos_credited_vs_true": 0.1704, "sec": 17.6}
+{"block": 4, "sigma": 0.001, "record": 2, "tokens": 100, "precision": "fp32", "cos_site_credited": 0.0321, "cos_weight_credited": 0.0539, "cos_weight_true": 0.3064, "cos_credited_vs_true": 0.1879, "sec": 27.9}
+{"block": 4, "sigma": 0.01, "record": 2, "tokens": 100, "precision": "fp32", "cos_site_credited": 0.0159, "cos_weight_credited": 0.0361, "cos_weight_true": 0.298, "cos_credited_vs_true": 0.1879, "sec": 28.0}

@@ -1,0 +1,4 @@
+{"part": "budget", "model": "gpt2", "D": 768, "L": 12, "block": 11, "rel": 1.0, "rows": 1775, "r90": 261, "r95": 340, "r99": 480}
+{"part": "descent", "model": "gpt2", "decoder": "full", "probes_per_step": 768.0, "weight_cos": 1.0, "dL_eta0.01": 0.00107137, "dL_eta0.03": 0.00320922, "pct_of_full": 100.0}
+{"part": "descent", "model": "gpt2", "decoder": "subspace", "probes_per_step": 62.7, "weight_cos": 0.6788, "dL_eta0.01": 0.00058478, "dL_eta0.03": 0.00174927, "pct_of_full": 54.5}
+{"part": "descent", "model": "gpt2", "decoder": "random", "probes_per_step": 63.0, "weight_cos": 0.2891, "dL_eta0.01": 0.00030812, "dL_eta0.03": 0.00092299, "pct_of_full": 28.8}
